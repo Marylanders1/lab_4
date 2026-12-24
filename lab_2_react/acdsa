@@ -1,0 +1,127 @@
+[33mcommit 9c28bbe0256984b4477cc9aadc821e53b373d9b2[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmaster[m[33m)[m
+Author: Kyselevych <artemkisa2000@gmail.com>
+Date:   Tue Dec 15 22:30:34 2026 +0200
+
+    Initial commit of CV structure
+
+[1mdiff --git a/index.html b/index.html[m
+[1mnew file mode 100644[m
+[1mindex 0000000..3c8bdec[m
+[1m--- /dev/null[m
+[1m+++ b/index.html[m
+[36m@@ -0,0 +1,114 @@[m
+[32m+[m[32m<!DOCTYPE html>[m
+[32m+[m[32m<html lang="uk">[m
+[32m+[m[32m<head>[m
+[32m+[m[32m    <meta charset="UTF-8">[m
+[32m+[m[32m    <meta name="viewport" content="width=device-width, initial-scale=1.0">[m
+[32m+[m[32m    <title>Резюме — Артем</title>[m
+[32m+[m[32m    <style>[m
+[32m+[m[32m        body {[m
+[32m+[m[32m            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;[m
+[32m+[m[32m            line-height: 1.6;[m
+[32m+[m[32m            color: #2c3e50;[m
+[32m+[m[32m            max-width: 720px;[m
+[32m+[m[32m            margin: 40px auto;[m
+[32m+[m[32m            padding: 25px 35px;[m
+[32m+[m[32m            background-color: #ffffff;[m
+[32m+[m[32m            border: 1px solid #e1e4e8;[m
+[32m+[m[32m            border-radius: 8px;[m
+[32m+[m[32m            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);[m
+[32m+[m[32m        }[m
+[32m+[m[32m        header {[m
+[32m+[m[32m            border-bottom: 2px solid #3498db;[m
+[32m+[m[32m            padding-bottom: 15px;[m
+[32m+[m[32m            margin-bottom: 20px;[m
+[32m+[m[32m        }[m
+[32m+[m[32m        h1 {[m
+[32m+[m[32m            margin: 0;[m
+[32m+[m[32m            font-size: 28px;[m
+[32m+[m[32m            color: #1a252f;[m
+[32m+[m[32m        }[m
+[32m+[m[32m        .subtitle {[m
+[32m+[m[32m            color: #555;[m
+[32m+[m[32m            font-size: 16px;[m
+[32m+[m[32m            margin-top: 5px;[m
+[32m+[m[32m        }[m
+[32m+[m[32m        h2 {[m
+[32m+[m[32m            color: #2980b9;[m
+[32m+[m[32m            font-size: 19px;[m
+[32m+[m[32m            margin-top: 25px;[m
+[32m+[m[32m            margin-bottom: 10px;[m
+[32m+[m[32m            border-bottom: 1px solid #eee;[m
+[32m+[m[32m            padding-bottom: 4px;[m
+[32m+[m[32m        }[m
+[32m+[m[32m        ul {[m
+[32m+[m[32m            margin: 8px 0;[m
+[32m+[m[32m            padding-left: 20px;[m
+[32m+[m[32m        }[m
+[32m+[m[32m        li {[m
+[32m+[m[32m            margin-bottom: 6px;[m
+[32m+[m[32m        }[m
+[32m+[m[32m        .job-title {[m
+[32m+[m[32m            font-weight: bold;[m
+[32m+[m[32m            color: #1a252f;[m
+[32m+[m[32m        }[m
+[32m+[m[32m        .job-period {[m
+[32m+[m[32m            color: #7f8c8d;[m
+[32m+[m[32m            font-size: 14px;[m
+[32m+[m[32m        }[m
+[32m+[m[32m    </style>[m
+[32m+[m[32m</head>[m
+[32m+[m[32m<body>[m
+[32m+[m
+[32m+[m[32m    <header>[m
+[32m+[m[32m        <h1>Артем</h1>[m
+[32m+[m[32m        <div class="subtitle">Вік: 19 років | Початківець в IT (Системне адміністрування / Мережі / Робота з БД)</div>[m
+[32m+[m[32m    </header>[m
+[32m+[m
+[32m+[m[32m    <section>[m
+[32m+[m[32m        <h2>Про себе</h2>[m
+[32m+[m[32m        <p>[m
+[32m+[m[32m            Відповідальний, стресостійкий та швидко навчаюся новим технологіям. Маю практичний досвід роботи[m[41m [m
+[32m+[m[32m            в інтенсивних умовах та щоденної комунікації з людьми. Захоплююся мережевими технологіями,[m[41m [m
+[32m+[m[32m            адмініструванням систем та роботою з базами даних. Прагну розвиватися в технічній сфері.[m
+[32m+[m[32m        </p>[m
+[32m+[m[32m    </section>[m
+[32m+[m
+[32m+[m[32m    <section>[m
+[32m+[m[32m        <h2>Технічні навички</h2>[m
+[32m+[m[32m        <ul>[m
+[32m+[m[32m            <li><strong>Бази даних:</strong> SQL (написання запитів, проєктування та розуміння структури реляційних БД).</li>[m
+[32m+[m[32m            <li><strong>Мережеві технології:</strong> архітектура комп'ютерних мереж, модель OSI та стек TCP/IP, базові мережеві протоколи (HTTP/HTTPS, DNS, DHCP, ARP).</li>[m
+[32m+[m[32m            <li><strong>Операційні системи та інструменти:</strong> впевнений користувач Linux та Windows, робота з командним рядком (терміналом), базові знання HTML/CSS та Git.</li>[m
+[32m+[m[32m        </ul>[m
+[32m+[m[32m    </section>[m
+[32m+[m
+[32m+[m[32m    <section>[m
+[32m+[m[32m        <h2>Досвід роботи</h2>[m
+[32m+[m[32m        <div>[m
+[32m+[m[32m            <span class="job-title">Оператор</span> — <span class="job-period">близько 1 року (теперішній час)</span>[m
+[32m+[m[32m            <ul>[m
+[32m+[m[32m                <li>Оперативна обробка великих обсягів даних та робота в спеціалізованому ПЗ.</li>[m
+[32m+[m[32m                <li>Висока швидкість друку, уважність до деталей та робота без помилок у стислі терміни.</li>[m
+[32m+[m[32m                <li>Ефективна комунікація та вирішення нестандартних робочих ситуацій.</li>[m
+[32m+[m[32m            </ul>[m
+[32m+[m[32m        </div>[m
+[32m+[m[32m        <div style="margin-top: 12px;">[m
+[32m+[m[32m            <span class="job-title">Кухар</span> — <span class="job-period">6 місяців</span>[m
+[32m+[m[32m            <ul>[m
+[32m+[m[32m                <li>Робота в умовах високої інтенсивності та багатозадачності.</li>[m
+[32m+[m[32m                <li>Дотримання суворих стандартів якості, тайм-менеджмент та злагоджена командна робота.</li>[m
+[32m+[m[32m            </ul>[m
+[32m+[m[32m        </div>[m
+[32m+[m[32m    </section>[m
+[32m+[m
+[32m+[m[32m    <section>[m
+[32m+[m[32m        <h2>Особисті якості</h2>[m
+[32m+[m[32m        <ul>[m
+[32m+[m[32m            <li>Швидка адаптація до нових інструментів та робочих процесів.</li>[m
+[32m+[m[32m            <li>Аналітичний склад розуму та вміння самостійно знаходити рішення технічних завдань.</li>[m
+[32m+[m[32m            <li>Дисциплінованість і орієнтація на результат.</li>[m
+[32m+[m[32m        </ul>[m
+[32m+[m[32m    </section>[m
+[32m+[m
+[32m+[m[32m</body>[m
+[32m+[m[32m</html>[m
+\ No newline at end of file[m

@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Лабораторна робота №4</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Моє портфоліо</h1>
+        <button id="themeButton">Змінити тему</button>
+    </header>
+
+    <main>
+        <section>
+            <h2>Про мене</h2>
+            <p>Вітаю на моєму сайті!</p>
+        </section>
+
+        <section>
+            <h2>Відгуки</h2>
+            <div id="reviews">
+                Завантаження відгуків...
+            </div>
+        </section>
+    </main>
+
+    <footer id="footer">
+        Інформація про браузер
+    </footer>
+
+
+
+<!-- Модальне вікно -->
+<div id="contactModal" class="modal">
+    <div class="modal-content">
+        <button id="closeModal" class="close-button">
+            Закрити
+        </button>
+
+        <h2>Зворотний зв'язок</h2>
+
+        <form <form
+             id="contactForm"
+             ыaction="https://formspree.io/f/mvkrvodb"
+             method="POST"
+>>
+            <label>Ім'я:</label>
+            <input type="text" name="name" required>
+
+            <label>Email:</label>
+            <input type="email" name="email" required>
+
+            <label>Номер телефону:</label>
+            <input type="tel" name="phone" required>
+
+            <label>Повідомлення:</label>
+            <textarea name="message" required></textarea>
+
+            <button type="submit">Надіслати</button>
+        </form>
+    </div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
+
